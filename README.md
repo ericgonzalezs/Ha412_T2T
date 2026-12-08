@@ -14,3 +14,5 @@ A script that may be particularly useful to the community is [Pysam_semiauto.py]
 The repeat and centromeres annotation scripts are [here](https://github.com/ericgonzalezs/Ha412_T2T/tree/main/Repeat_centromere_annotation)
 
 The scripts for the gene annotation are [here](https://github.com/ericgonzalezs/Ha412_T2T/tree/main/Gene_annotations)
+
+The Strand-seq related scripts are [here](https://github.com/ericgonzalezs/Ha412_T2T/tree/main/StrandSeq)
